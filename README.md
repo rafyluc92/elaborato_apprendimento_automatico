@@ -1,1 +1,1 @@
-# elaborato_apprendimento_automatico
+# elaborato_apprendimento_automatico e apprendimento profondo
